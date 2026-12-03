@@ -1,0 +1,196 @@
+{
+  "users": {
+    "HV-SHARIF": {
+      "userId": "HV-SHARIF",
+      "handle": "Ndugga Sharif",
+      "tier": "syndicate",
+      "creditBalanceCents": 25000,
+      "unlockedRoomIds": [
+        "room-alpha",
+        "room-london",
+        "room-syndicate"
+      ],
+      "purchasedMeetingIds": [
+        "mtg-london-open"
+      ],
+      "joinedAt": "2026-12-01T13:59:52.811Z"
+    },
+    "HV-TEAM01": {
+      "userId": "HV-TEAM01",
+      "handle": "Hiverland Desk",
+      "tier": "pro",
+      "creditBalanceCents": 10000,
+      "unlockedRoomIds": [
+        "room-alpha",
+        "room-london"
+      ],
+      "purchasedMeetingIds": [],
+      "joinedAt": "2026-12-01T13:59:52.811Z"
+    },
+    "HV-5KEJ": {
+      "userId": "HV-5KEJ",
+      "handle": "SmokeVerify",
+      "tier": "explorer",
+      "creditBalanceCents": 2500,
+      "unlockedRoomIds": [
+        "room-alpha"
+      ],
+      "purchasedMeetingIds": [],
+      "joinedAt": "2026-12-01T13:59:55.818Z"
+    }
+  },
+  "rooms": [
+    {
+      "id": "room-alpha",
+      "code": "RM-ALPHA",
+      "name": "Hiverland Global Trading Lounge",
+      "topic": "Open beginner-to-pro discussion, session structure, and risk sizing Q&A.",
+      "hostId": "HV-SHARIF",
+      "hostHandle": "Ndugga Sharif",
+      "visibility": "public",
+      "ticketPriceCents": 0,
+      "requiredTier": "explorer",
+      "createdAt": "2026-12-01T13:59:52.811Z",
+      "messages": [
+        {
+          "id": "msg-seed-1",
+          "roomId": "room-alpha",
+          "senderId": "HV-SHARIF",
+          "senderHandle": "Ndugga Sharif",
+          "senderTier": "syndicate",
+          "text": "Welcome to Hiverland Live. Share your Node ID to invite peers, test WebRTC voice, and keep every setup inside the 1% risk rule.",
+          "createdAt": "2026-12-01T13:59:52.811Z"
+        }
+      ],
+      "ideas": [
+        {
+          "id": "idea-seed-1",
+          "roomId": "room-alpha",
+          "authorId": "HV-SHARIF",
+          "authorHandle": "Ndugga Sharif",
+          "authorTier": "syndicate",
+          "instrument": "EUR/USD",
+          "bias": "Long",
+          "entryPrice": "1.0840",
+          "stopLoss": "1.0820",
+          "targetPrice": "1.0890",
+          "timeframe": "1H",
+          "rationale": "Clean higher-low retest into London overlap demand with 1:2.5 R:R profile.",
+          "upvoterIds": [
+            "HV-SHARIF",
+            "HV-TEAM01"
+          ],
+          "tipsTotalCents": 0,
+          "createdAt": "2026-12-01T13:59:52.811Z"
+        }
+      ]
+    },
+    {
+      "id": "room-london",
+      "code": "RM-LONDON",
+      "name": "London–NY Overlap Execution Desk",
+      "topic": "Focused liquidity sweeps, intraday structure mapping, and live commentary.",
+      "hostId": "HV-TEAM01",
+      "hostHandle": "Hiverland Desk",
+      "visibility": "paid",
+      "ticketPriceCents": 1500,
+      "requiredTier": "pro",
+      "createdAt": "2026-12-01T13:59:52.811Z",
+      "messages": [
+        {
+          "id": "msg-seed-2",
+          "roomId": "room-london",
+          "senderId": "HV-TEAM01",
+          "senderHandle": "Hiverland Desk",
+          "senderTier": "pro",
+          "text": "Pro Desk room active. Unlock with a $15 session ticket or Pro Desk membership.",
+          "createdAt": "2026-12-01T13:59:52.811Z"
+        }
+      ],
+      "ideas": [
+        {
+          "id": "idea-seed-2",
+          "roomId": "room-london",
+          "authorId": "HV-TEAM01",
+          "authorHandle": "Hiverland Desk",
+          "authorTier": "pro",
+          "instrument": "NAS100",
+          "bias": "Watch",
+          "entryPrice": "20980",
+          "stopLoss": "20935",
+          "targetPrice": "21115",
+          "timeframe": "15M",
+          "rationale": "Waiting for NY open sweep of Asia low before evaluating 3R confirmation.",
+          "upvoterIds": [
+            "HV-TEAM01"
+          ],
+          "tipsTotalCents": 0,
+          "createdAt": "2026-12-01T13:59:52.811Z"
+        }
+      ]
+    },
+    {
+      "id": "room-syndicate",
+      "code": "RM-SYNDICATE",
+      "name": "Founder's Syndicate War Room",
+      "topic": "Executive multi-timeframe top-down reviews led by Ndugga Sharif & Hiverland Team.",
+      "hostId": "HV-SHARIF",
+      "hostHandle": "Ndugga Sharif",
+      "visibility": "paid",
+      "ticketPriceCents": 2500,
+      "requiredTier": "syndicate",
+      "createdAt": "2026-12-01T13:59:52.811Z",
+      "messages": [
+        {
+          "id": "msg-seed-3",
+          "roomId": "room-syndicate",
+          "senderId": "HV-SHARIF",
+          "senderHandle": "Ndugga Sharif",
+          "senderTier": "syndicate",
+          "text": "Syndicate War Room online. Weekly macro bias and asymmetric risk reviews posted here.",
+          "createdAt": "2026-12-01T13:59:52.811Z"
+        }
+      ],
+      "ideas": []
+    }
+  ],
+  "meetings": [
+    {
+      "id": "mtg-london-open",
+      "code": "MTG-801",
+      "title": "Weekly Market Structure & 1% Risk Audit",
+      "agenda": "Live chart mapping, position sizing drills, and open Q&A with Ndugga Sharif.",
+      "hostId": "HV-SHARIF",
+      "hostHandle": "Ndugga Sharif",
+      "roomId": "room-alpha",
+      "scheduledFor": "2026-12-02T13:30:00.000Z",
+      "durationMin": 45,
+      "ticketPriceCents": 0,
+      "attendeeIds": [
+        "HV-SHARIF",
+        "HV-TEAM01"
+      ],
+      "status": "scheduled",
+      "createdAt": "2026-12-01T13:59:52.811Z"
+    },
+    {
+      "id": "mtg-pro-execution",
+      "code": "MTG-904",
+      "title": "Pro Desk Live Tape & Liquidity Breakdown",
+      "agenda": "Ticketed strategy briefing covering London–NY overlap confirmation triggers.",
+      "hostId": "HV-SHARIF",
+      "hostHandle": "Ndugga Sharif",
+      "roomId": "room-london",
+      "scheduledFor": "2026-12-03T14:00:00.000Z",
+      "durationMin": 60,
+      "ticketPriceCents": 1500,
+      "attendeeIds": [
+        "HV-SHARIF"
+      ],
+      "status": "scheduled",
+      "createdAt": "2026-12-01T13:59:52.811Z"
+    }
+  ],
+  "invites": [],
+  "revenueLedger": []
+}

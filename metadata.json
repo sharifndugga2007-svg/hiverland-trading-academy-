@@ -1,0 +1,6 @@
+{
+  "name": "Trading Academy Beta",
+  "description": "Structured beginner-to-pro trading study platform with interactive position sizing tools, beginner curriculum, knowledge checks, and local progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

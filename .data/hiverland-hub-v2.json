@@ -1,0 +1,241 @@
+{
+  "users": {
+    "HV-SHARIF": {
+      "userId": "HV-SHARIF",
+      "handle": "Ndugga Sharif",
+      "joinedAt": "2026-12-01T15:03:01.510Z"
+    },
+    "HV-TEAM01": {
+      "userId": "HV-TEAM01",
+      "handle": "Hiverland Team",
+      "joinedAt": "2026-12-01T15:03:01.510Z"
+    },
+    "HV-QSQ2": {
+      "userId": "HV-QSQ2",
+      "handle": "Smoke Tester",
+      "joinedAt": "2026-12-01T15:03:04.445Z"
+    },
+    "HV-QX3E": {
+      "userId": "HV-QX3E",
+      "handle": "Alice",
+      "joinedAt": "2026-12-01T15:28:34.587Z"
+    },
+    "HV-YXXY": {
+      "userId": "HV-YXXY",
+      "handle": "Bob",
+      "joinedAt": "2026-12-01T15:28:34.607Z"
+    },
+    "HV-GZKN": {
+      "userId": "HV-GZKN",
+      "handle": "Hiverland Member",
+      "joinedAt": "2026-12-01T16:30:04.486Z"
+    },
+    "HV-AM5C": {
+      "userId": "HV-AM5C",
+      "handle": "Smoke Trader",
+      "joinedAt": "2026-12-03T05:57:25.959Z"
+    }
+  },
+  "rooms": [
+    {
+      "id": "room-alpha",
+      "code": "RM-ALPHA",
+      "name": "Global Lounge",
+      "topic": "Open chat, trade ideas, voice calls, and beginner-to-advanced study.",
+      "hostId": "HV-SHARIF",
+      "hostHandle": "Ndugga Sharif",
+      "visibility": "public",
+      "allowedUserIds": [],
+      "createdAt": "2026-12-01T15:03:01.510Z",
+      "messages": [
+        {
+          "id": "msg-seed-1",
+          "threadType": "room",
+          "threadId": "room-alpha",
+          "senderId": "HV-SHARIF",
+          "senderHandle": "Ndugga Sharif",
+          "text": "Welcome to Hiverland! Copy your Invite ID to add friends, send voice notes, jump on video calls, or open multiple room and meeting windows at once.",
+          "reactions": {},
+          "createdAt": "2026-12-01T15:03:01.510Z"
+        },
+        {
+          "id": "msg-seed-2",
+          "threadType": "room",
+          "threadId": "room-alpha",
+          "senderId": "HV-TEAM01",
+          "senderHandle": "Hiverland Team",
+          "text": "London–NY overlap study idea ready below — open any room or meeting in its own window anytime.",
+          "idea": {
+            "instrument": "EUR/USD",
+            "bias": "Long",
+            "entryPrice": "1.0840",
+            "stopLoss": "1.0820",
+            "targetPrice": "1.0890",
+            "timeframe": "1H",
+            "rationale": "Clean higher-low retest into London demand with 1:2.5 risk-to-reward."
+          },
+          "reactions": {
+            "🔥": [
+              "HV-SHARIF"
+            ]
+          },
+          "createdAt": "2026-12-01T15:03:01.510Z"
+        }
+      ]
+    },
+    {
+      "id": "room-study",
+      "code": "RM-STUDY",
+      "name": "Chart & Idea Lab",
+      "topic": "Share chart setups, discuss entries and stops, and learn together.",
+      "hostId": "HV-TEAM01",
+      "hostHandle": "Hiverland Team",
+      "visibility": "public",
+      "allowedUserIds": [],
+      "createdAt": "2026-12-01T15:03:01.510Z",
+      "messages": [
+        {
+          "id": "msg-seed-3",
+          "threadType": "room",
+          "threadId": "room-study",
+          "senderId": "HV-TEAM01",
+          "senderHandle": "Hiverland Team",
+          "text": "Drop your EUR/USD, NAS100, or Gold setups using the + button in the chat bar.",
+          "reactions": {},
+          "createdAt": "2026-12-01T15:03:01.510Z"
+        }
+      ]
+    },
+    {
+      "id": "room-1796138914625",
+      "code": "RM-YRE7",
+      "name": "Private Test",
+      "topic": "Test",
+      "hostId": "HV-QX3E",
+      "hostHandle": "Alice",
+      "visibility": "invite",
+      "allowedUserIds": [
+        "HV-QX3E"
+      ],
+      "createdAt": "2026-12-01T15:28:34.625Z",
+      "messages": [
+        {
+          "id": "msg-1796138914625",
+          "threadType": "room",
+          "threadId": "room-1796138914625",
+          "senderId": "HV-QX3E",
+          "senderHandle": "Alice",
+          "text": "Room RM-YRE7 created by Alice (HV-QX3E).",
+          "reactions": {},
+          "createdAt": "2026-12-01T15:28:34.625Z"
+        },
+        {
+          "id": "msg-1796138914627-jv9a",
+          "threadType": "room",
+          "threadId": "room-1796138914625",
+          "senderId": "HV-QX3E",
+          "senderHandle": "Alice",
+          "text": "Secret check",
+          "reactions": {},
+          "createdAt": "2026-12-01T15:28:34.627Z"
+        }
+      ]
+    }
+  ],
+  "meetings": [
+    {
+      "id": "mtg-801",
+      "code": "MTG-801",
+      "title": "Daily Market & Risk Sync",
+      "agenda": "Open live audio/video meeting with Ndugga Sharif & Hiverland Team.",
+      "hostId": "HV-SHARIF",
+      "hostHandle": "Ndugga Sharif",
+      "scheduledFor": "2026-12-01T16:03:01.510Z",
+      "durationMin": 45,
+      "attendeeIds": [
+        "HV-SHARIF",
+        "HV-TEAM01"
+      ],
+      "status": "live",
+      "createdAt": "2026-12-01T15:03:01.510Z",
+      "messages": [
+        {
+          "id": "msg-mtg-1",
+          "threadType": "meeting",
+          "threadId": "mtg-801",
+          "senderId": "HV-SHARIF",
+          "senderHandle": "Ndugga Sharif",
+          "text": "Meeting room is live! Turn on your mic or camera above, or chat right here.",
+          "reactions": {},
+          "createdAt": "2026-12-01T15:03:01.510Z"
+        }
+      ]
+    },
+    {
+      "id": "mtg-802",
+      "code": "MTG-802",
+      "title": "London–NY Session Briefing",
+      "agenda": "Review key price levels, candlestick setups, and 1% risk sizing.",
+      "hostId": "HV-TEAM01",
+      "hostHandle": "Hiverland Team",
+      "scheduledFor": "2026-12-01T18:03:01.510Z",
+      "durationMin": 60,
+      "attendeeIds": [
+        "HV-SHARIF",
+        "HV-TEAM01"
+      ],
+      "status": "scheduled",
+      "createdAt": "2026-12-01T15:03:01.510Z",
+      "messages": []
+    }
+  ],
+  "directMessages": {
+    "dm:HV-QX3E:HV-YXXY": [
+      {
+        "id": "msg-1796138914628-abyw",
+        "threadType": "dm",
+        "threadId": "dm:HV-QX3E:HV-YXXY",
+        "senderId": "HV-QX3E",
+        "senderHandle": "Alice",
+        "text": "Hi Bob",
+        "reactions": {},
+        "createdAt": "2026-12-01T15:28:34.628Z"
+      }
+    ],
+    "dm:HV-AM5C:HV-SHARIF": [
+      {
+        "id": "msg-1796277446015-8kp1",
+        "threadType": "dm",
+        "threadId": "dm:HV-AM5C:HV-SHARIF",
+        "senderId": "HV-AM5C",
+        "senderHandle": "Smoke Trader",
+        "text": "Attached EUR/USD trade journal CSV",
+        "attachments": [
+          {
+            "id": "f-1796277445986-eea1d461f470",
+            "name": "eurusd_journal.csv",
+            "mimeType": "text/csv; charset=utf-8",
+            "sizeBytes": 45,
+            "url": "/api/files/f-1796277445986-eea1d461f470",
+            "isImage": false
+          }
+        ],
+        "reactions": {},
+        "createdAt": "2026-12-03T05:57:26.015Z"
+      }
+    ]
+  },
+  "invites": [],
+  "files": {
+    "f-1796277445986-eea1d461f470": {
+      "id": "f-1796277445986-eea1d461f470",
+      "storedName": "f-1796277445986-eea1d461f470.csv",
+      "name": "eurusd_journal.csv",
+      "mimeType": "text/csv; charset=utf-8",
+      "sizeBytes": 45,
+      "isImage": false,
+      "uploadedBy": "HV-AM5C",
+      "createdAt": "2026-12-03T05:57:25.986Z"
+    }
+  }
+}
